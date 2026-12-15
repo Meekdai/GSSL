@@ -1,1 +1,1 @@
-✅ meekdai.com 证书正常，剩余 80 天
+✅ meekdai.com 证书正常，剩余 78 天
